@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f3ec" />
+  <meta name="description" content="StyleCorner — discover your everyday style, build your look and get advice from your personal style assistant." />
+  <title>StyleCorner — Wear your own story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announcement-bar"><span>THE STYLE EDIT</span><i>✳</i> A little more you, every day <b>Free delivery over ₹1,499</b></div>
+
+  <header class="header" id="top">
+    <a href="#top" class="brand" aria-label="StyleCorner home"><span class="brand-symbol">s<span>.</span></span><span class="brand-word">stylecorner<small>WEAR YOUR OWN STORY</small></span></a>
+    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#shop" class="active">Shop all</a>
+      <a href="#collections">Collections</a>
+      <a href="#looks">Style ideas</a>
+      <a href="#outfitLab">Outfit Lab</a>
+      <a href="#styleProfile">My Style</a>
+      <button class="nav-ai" id="shoppingAssistantOpen">Shopping help</button>
+      <button class="nav-ai" id="navAiButton">✦ Style AI</button>
+    </nav>
+    <div class="header-tools">
+      <button class="header-icon" id="searchFocusButton" aria-label="Focus search" title="Search">⌕</button>
+      <button class="header-action" id="openWishlistButton" aria-label="Open wishlist">♡ <span class="action-word">Saved</span><b id="wishlistCount">0</b></button>
+      <button class="header-action bag-action" id="openBagButton">Bag <b id="bagCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> PERSONAL STYLE, WITH A LITTLE SPARK</div>
+        <h1>Wear your<br /><em>own story.</em></h1>
+        <p>Clothes, shoes and little finishing touches that feel like <strong>you</strong>. Find the pieces you’ll reach for on repeat.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#shop">Explore the edit <span>↗</span></a><button class="button button-line" id="heroAiButton">Meet your Style AI <span>✦</span></button></div>
+        <div class="hero-proof"><div class="proof-avatars"><span>A</span><span>M</span><span>R</span></div><span><strong>Your style, your rules.</strong><small>Thoughtful picks for every day.</small></span><span class="proof-star">✳</span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=88" alt="Fashion editorial featuring a modern everyday outfit" onerror="this.style.display='none'" />
+        <div class="hero-image-wash"></div>
+        <div class="hero-side-note">THE<br />EVERYDAY<br /><em>EDIT</em></div>
+        <div class="hero-caption"><span>01 / FIND YOUR FEEL</span><span>STYLECORNER STUDIO</span></div>
+        <div class="hero-floating-card"><span class="floating-icon">✦</span><span><strong>Style, sorted.</strong><small>Discover your next favourite.</small></span><b>↗</b></div>
+      </div>
+      <div class="hero-vertical-label">GOOD STYLE IS PERSONAL — EST. 2026</div>
+    </section>
+
+    <section class="value-bar" aria-label="StyleCorner values">
+      <div><span>✦</span><strong>Curated, not crowded</strong><small>Find the pieces that feel right</small></div>
+      <div><span>♡</span><strong>Made for real life</strong><small>Comfort meets personality</small></div>
+      <div><span>↗</span><strong>Good finds, better prices</strong><small>Little wins in every collection</small></div>
+      <div><span>✳</span><strong>Your style, your rules</strong><small>No rules. Just good choices.</small></div>
+    </section>
+
+    <section class="category-section page-width" id="collections">
+      <div class="section-topline"><div><div class="eyebrow"><span></span> A GOOD PLACE TO START</div><h2>Shop by <em>mood.</em></h2></div><p>Start with what you love.<br />The rest will find its way.</p></div>
+      <div class="category-tiles">
+        <button class="category-tile tile-women" data-category-jump="Women"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=85" alt="Curated women's fashion pieces" loading="lazy" /><span class="tile-shade"></span><span class="tile-label"><small>01 / THE EDIT</small><strong>Women</strong><i>Explore ↗</i></span></button>
+        <button class="category-tile tile-men" data-category-jump="Men"><img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=800&q=85" alt="Men's casual fashion and accessories" loading="lazy" /><span class="tile-shade"></span><span class="tile-label"><small>02 / THE EDIT</small><strong>Men</strong><i>Explore ↗</i></span></button>
+        <button class="category-tile tile-shoes" data-category-jump="Shoes"><img src="https://images.unsplash.com/photo-1757513189385-580a91ac7fe4?auto=format&fit=crop&w=800&q=85" alt="Everyday sneaker collection" loading="lazy" /><span class="tile-shade"></span><span class="tile-label"><small>03 / THE FINISH</small><strong>Shoes</strong><i>Explore ↗</i></span></button>
+        <button class="category-tile tile-accessories" data-category-jump="Accessories"><img src="https://images.unsplash.com/photo-1681747685985-a401c271156c?auto=format&fit=crop&w=800&q=85" alt="Accessories and handbags" loading="lazy" /><span class="tile-shade"></span><span class="tile-label"><small>04 / THE DETAILS</small><strong>Accessories</strong><i>Explore ↗</i></span></button>
+      </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="page-width">
+        <div class="shop-heading"><div><div class="eyebrow"><span></span> THE GOOD STUFF</div><h2>Find your <em>favourite.</em></h2><p>Fresh fits, everyday essentials and details that make the look.</p></div><div class="stock-note"><span class="live-dot"></span> A collection picked with care</div></div>
+        <div class="shop-controls">
+          <label class="search-field"><span>⌕</span><input type="search" id="searchInput" list="productSuggestions" placeholder="Search kurta, sneakers, watch..." autocomplete="off" /><datalist id="productSuggestions"></datalist><kbd>⌘ K</kbd></label>
+          <div class="sort-controls"><label for="sortSelect">Sort</label><select id="sortSelect"><option value="featured">Featured</option><option value="newest">Just added</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="rating">Top rated</option><option value="discount">Biggest deal</option></select></div>
+        </div>
+        <div class="filter-line"><div class="category-filters" id="categoryFilters">
+          <button class="filter-chip selected" data-category="All">All pieces <small>60</small></button><button class="filter-chip" data-category="Women">Women</button><button class="filter-chip" data-category="Men">Men</button><button class="filter-chip" data-category="Kids">Kids</button><button class="filter-chip" data-category="Shoes">Shoes</button><button class="filter-chip" data-category="Bags">Bags</button><button class="filter-chip" data-category="Accessories">Accessories</button>
+        </div><div class="extra-filters"><select id="priceFilter" aria-label="Price filter"><option value="all">All prices</option><option value="under500">Under ₹500</option><option value="500to1000">₹500–₹1,000</option><option value="above1000">Above ₹1,000</option></select><select id="brandFilter" aria-label="Brand"><option value="all">All brands</option></select><select id="colorFilter" aria-label="Colour"><option value="all">All colours</option></select><select id="sizeFilter" aria-label="Size"><option value="all">All sizes</option></select><select id="ratingFilter" aria-label="Minimum rating"><option value="all">Any rating</option><option value="4">4★ & up</option><option value="4.5">4.5★ & up</option></select><button id="wishlistOnlyButton" class="plain-filter">♡ Saved only</button><button id="clearFiltersButton" class="clear-filter">Clear</button></div></div>
+        <div class="results-summary"><span id="resultsCount">Showing 60 pieces</span><span class="summary-dot"></span><span>Made for your everyday</span><span class="compare-hint">Select up to 3 to compare</span></div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="emptyState"><span>✳</span><h3>No matches this time.</h3><p>Try a different search or clear your filters to explore the edit.</p><button class="button button-dark" id="emptyResetButton">Show everything ↗</button></div>
+        <section class="recent-section hidden" id="recentSection" aria-label="Recently viewed products"><div class="recent-head"><div><div class="eyebrow"><span></span> BACK ON YOUR RADAR</div><h3>Recently viewed.</h3></div><span>Pick up where you left off.</span></div><div class="recent-products" id="recentProducts"></div></section>
+      </div>
+    </section>
+
+    <section class="style-studio page-width" id="looks">
+      <div class="studio-art"><img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=85" alt="Soft knitwear and everyday wardrobe details" loading="lazy" /><span class="studio-stamp">THE<br />STYLE<br /><i>STUDIO</i></span><span class="studio-caption">A LITTLE INSPIRATION GOES A LONG WAY</span></div>
+      <div class="studio-copy"><div class="eyebrow"><span></span> YOUR PERSONAL STYLE SIDEKICK</div><h2>Not sure what<br />goes with <em>what?</em></h2><p>Tell our Style AI where you're headed, what you love and your budget. Get an outfit idea built from the StyleCorner collection.</p><div class="studio-points"><span><b>01</b> Tell us the occasion</span><span><b>02</b> Pick the vibe you like</span><span><b>03</b> Get your look, instantly</span></div><button class="button button-dark" id="openStyleAiButton">Ask your Style AI <span>✦</span></button><small class="studio-disclaimer">A quick, in-browser style assistant. No sign-up needed.</small></div>
+    </section>
+
+    <section class="lookbook-section page-width">
+      <div class="section-topline"><div><div class="eyebrow"><span></span> PUT THE PIECES TOGETHER</div><h2>Looks worth <em>saving.</em></h2></div><p>Little outfit formulas to get you<br />out the door feeling good.</p></div>
+      <div class="lookbook-grid" id="lookbookGrid">
+        <article class="look-card look-card-large"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85" alt="Relaxed everyday street-style outfit" loading="lazy" /><div class="look-card-overlay"><span>01 / OFF-DUTY</span><h3>The easy<br /><em>everyday.</em></h3><button data-look="everyday">Shop this vibe ↗</button></div></article>
+        <article class="look-card look-card-small"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=85" alt="Neutral wardrobe styling inspiration" loading="lazy" /><div class="look-card-overlay"><span>02 / SOFT NEUTRALS</span><h3>Quietly<br /><em>put together.</em></h3><button data-look="neutral">Shop this vibe ↗</button></div></article>
+        <article class="look-card look-card-small"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Expressive street style fashion look" loading="lazy" /><div class="look-card-overlay"><span>03 / COLOUR PLAY</span><h3>A little<br /><em>extra.</em></h3><button data-look="bold">Shop this vibe ↗</button></div></article>
+      </div>
+    </section>
+
+
+    <section class="pro-section page-width" id="trendingSection">
+      <div class="section-topline"><div><div class="eyebrow"><span></span> THE CURRENT MOOD</div><h2>Trending <em>right now.</em></h2></div><p>Pieces getting a little extra love<br />from the StyleCorner edit.</p></div>
+      <div class="trend-rail" id="trendingProducts"></div>
+    </section>
+
+    <section class="shop-the-look page-width" id="shopTheLook">
+      <div class="section-topline"><div><div class="eyebrow"><span></span> ONE LOOK, MANY POSSIBILITIES</div><h2>Shop the <em>look.</em></h2></div><p>Tap the little stars to discover<br />the pieces behind the outfit.</p></div>
+      <div class="look-hotspot-layout">
+        <div class="hotspot-photo"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=88" alt="Street style outfit inspiration" loading="lazy" /><button class="look-pin pin-one" data-hotspot="2" aria-label="View denim jeans">✦</button><button class="look-pin pin-two" data-hotspot="9" aria-label="View sneakers">✦</button><button class="look-pin pin-three" data-hotspot="17" aria-label="View watch">✦</button><span class="hotspot-caption">THE OFF-DUTY FORMULA / 03 PIECES</span></div>
+        <div class="hotspot-copy"><div class="eyebrow">THE STYLE FORMULA</div><h3>Easy layers.<br /><em>Strong details.</em></h3><p>A relaxed base, crisp footwear and one detail that makes the outfit yours. Explore the pieces behind this look.</p><div id="shopLookProducts" class="shop-look-products"></div><button class="button button-dark" id="addShopLookButton">Add the look to my outfit lab ↗</button></div>
+      </div>
+    </section>
+
+    <section class="outfit-lab-section" id="outfitLab">
+      <div class="page-width outfit-lab-inner"><div class="outfit-lab-intro"><div class="eyebrow"><span></span> MIX IT. MATCH IT. MAKE IT YOURS.</div><h2>Welcome to<br /><em>The Outfit Lab.</em></h2><p>Build a look from real StyleCorner pieces. Choose a mood, set your budget and let the combinations come together.</p><div class="lab-stamp">YOUR LOOK<br /><b>YOUR RULES ✳</b></div></div>
+        <div class="outfit-builder"><div class="builder-top"><div><small>OUTFIT BUILDER</small><h3>Build your look</h3></div><span class="builder-step">01 — 04</span></div>
+          <div class="builder-controls"><label>Occasion<select id="labOccasion"><option value="everyday">Everyday</option><option value="college">College</option><option value="office">Office</option><option value="party">Party</option><option value="travel">Travel</option><option value="festive">Festive</option></select></label><label>Style mood<select id="labMood"><option value="casual">Casual & easy</option><option value="minimal">Minimal</option><option value="street">Streetwear</option><option value="classic">Classic</option><option value="bold">Bold & expressive</option></select></label><label>Budget (₹)<input type="number" id="labBudget" min="500" step="100" value="2500" /></label></div>
+          <button class="button button-dark" id="generateOutfitButton">Generate my outfit <span>✦</span></button>
+          <div class="outfit-result" id="outfitResult"><div class="lab-placeholder"><span>✳</span><strong>Your next favourite look starts here.</strong><small>Pick your mood and generate an outfit to see the pieces together.</small></div></div>
+          <div class="saved-outfits-wrap"><div class="saved-outfits-head"><strong>Saved looks</strong><span id="savedOutfitCount">0 saved</span></div><div id="savedOutfits" class="saved-outfits"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="profile-section page-width" id="styleProfile">
+      <div class="profile-copy"><div class="eyebrow"><span></span> GET TO KNOW YOUR STYLE</div><h2>Your style,<br /><em>your settings.</em></h2><p>Save a few preferences and Style AI can use them as a starting point for more relevant ideas.</p><div class="profile-stat-row"><div><strong id="profileSavedCount">0</strong><small>Saved pieces</small></div><div><strong id="profileRecentCount">0</strong><small>Recently viewed</small></div><div><strong id="profileOutfitCount">0</strong><small>Saved looks</small></div></div></div>
+      <form class="profile-card" id="styleProfileForm"><div class="profile-card-head"><span>✦</span><div><strong>My Style Profile</strong><small>Saved on this device</small></div><b>EDIT</b></div><div class="profile-grid"><label>My style<select id="profileStyle"><option>Casual</option><option>Minimal</option><option>Streetwear</option><option>Classic</option><option>Traditional</option><option>Bold</option></select></label><label>Favourite palette<select id="profileColors"><option>Neutrals</option><option>Earth tones</option><option>Black & white</option><option>Pastels</option><option>Bright colours</option><option>All colours</option></select></label><label>Usual size<select id="profileSize"><option>XS</option><option>S</option><option>M</option><option>L</option><option>XL</option><option>One size</option></select></label><label>Comfort budget (₹)<input type="number" id="profileBudget" min="500" step="100" /></label></div><button class="button button-dark" type="submit">Save my preferences ↗</button></form>
+    </section>
+
+    <section class="gift-section page-width" id="giftFinder"><div class="gift-copy"><div class="eyebrow"><span></span> A LITTLE SOMETHING FOR SOMEONE</div><h2>Find a gift<br /><em>they’ll love.</em></h2><p>Take the guesswork out of gifting. Tell us who it’s for and your budget.</p><div class="gift-form"><label>Who are you shopping for?<select id="giftRecipient"><option value="any">Anyone</option><option value="women">Her</option><option value="men">Him</option><option value="kids">A little one</option><option value="friend">A friend</option></select></label><label>What’s the occasion?<select id="giftOccasion"><option>Birthday</option><option>Thank you</option><option>Celebration</option><option>Just because</option></select></label><label>Budget<select id="giftBudget"><option value="500">Under ₹500</option><option value="1000">Under ₹1,000</option><option value="2000" selected>Under ₹2,000</option><option value="5000">Under ₹5,000</option></select></label><button class="button button-dark" id="findGiftButton">Find a thoughtful gift ↗</button></div></div><div class="gift-results" id="giftResults"><div class="gift-placeholder">✳<span>Your gift edit will appear here.</span></div></div></section>
+
+    <section class="smart-shopping-section" id="smartShopping"><div class="page-width smart-grid">
+      <div class="smart-card price-watch-card"><div class="smart-card-icon">◉</div><div class="eyebrow">KEEP AN EYE ON YOUR FAVOURITES</div><h3>Price watch.</h3><p>Save products here and check back for a demo price-change alert.</p><div id="priceWatchItems" class="price-watch-items"></div><button class="text-link" id="showPriceWatchButton">Browse watched items ↗</button></div>
+      <div class="smart-card goal-card"><div class="smart-card-icon">◎</div><div class="eyebrow">SHOP WITH A PLAN</div><h3>Your shopping goal.</h3><p>Set a budget and keep an eye on your bag total as you build your edit.</p><label>My budget (₹)<input type="number" id="goalBudgetInput" min="500" step="100" /></label><div class="goal-track"><span id="goalProgress"></span></div><div class="goal-foot"><span id="goalSpent">₹0 in your bag</span><strong id="goalPercent">0%</strong></div><small class="demo-note">A planning tool for this demo — no payment is processed.</small></div>
+      <div class="smart-card coupon-card"><div class="smart-card-icon">✳</div><div class="eyebrow">A LITTLE EXTRA JOY</div><h3>Good finds, better deals.</h3><p>Try a demo coupon at checkout. No real transaction is made.</p><div class="coupon-code"><strong>STYLE10</strong><span>10% OFF · DEMO</span><button data-copy-coupon="STYLE10">Copy</button></div><div class="coupon-code"><strong>FIRST15</strong><span>15% OFF · DEMO</span><button data-copy-coupon="FIRST15">Copy</button></div><div class="coupon-code"><strong>FREESHIP</strong><span>FREE DELIVERY · DEMO</span><button data-copy-coupon="FREESHIP">Copy</button></div></div>
+    </div></section>
+
+    <section class="community-section page-width" id="community"><div class="section-topline"><div><div class="eyebrow"><span></span> REAL TALK, STYLE NOTES</div><h2>The community <em>loves.</em></h2></div><p>Sample review cards to demonstrate<br />how a real community layer could work.</p></div><div class="review-summary"><div class="review-score"><strong>4.8</strong><span>★★★★★</span><small>Demo community rating</small></div><div class="review-bars"><div><span>5 stars</span><i><b style="width:82%"></b></i><small>82%</small></div><div><span>4 stars</span><i><b style="width:14%"></b></i><small>14%</small></div><div><span>3 stars</span><i><b style="width:4%"></b></i><small>4%</small></div></div><div class="review-summary-note">Thoughtful picks.<br /><em>Helpful opinions.</em></div></div><div class="community-reviews" id="communityReviews"></div><p class="demo-note">Reviews shown are illustrative demo content, not verified customer submissions.</p></section>
+
+    <section class="wrapped-section" id="styleWrapped"><div class="page-width wrapped-inner"><div><div class="eyebrow"><span></span> YOUR PERSONAL STYLE RECAP</div><h2>Your StyleCorner<br /><em>story so far.</em></h2><p>A little snapshot of what you’ve been exploring and saving. Your data stays in this browser.</p><button class="button button-light" id="refreshWrappedButton">Refresh my style story ↗</button></div><div class="wrapped-card" id="wrappedCard"><div class="wrapped-label">STYLECORNER / YOUR EDIT</div><div class="wrapped-big-number" id="wrappedSaved">00</div><strong>pieces saved</strong><div class="wrapped-divider"></div><div class="wrapped-stats"><div><strong id="wrappedViews">00</strong><small>pieces explored</small></div><div><strong id="wrappedLooks">00</strong><small>looks created</small></div><div><strong id="wrappedCategory">—</strong><small>your top category</small></div></div><div class="wrapped-footer">YOUR STYLE. YOUR STORY. ✳</div></div></div></section>
+
+    <section class="newsletter-section"><div class="newsletter-inner"><div><div class="eyebrow"><span></span> NOTES FROM THE STYLE DESK</div><h2>A little style<br /><em>in your inbox.</em></h2><p>New drops, outfit notes and the occasional lovely surprise.</p></div><form id="newsletterForm" class="newsletter-form"><label for="newsletterEmail">Your email address</label><div><input type="email" id="newsletterEmail" placeholder="you@example.com" required /><button type="submit">Count me in ↗</button></div><small id="newsletterMessage">No spam. Just the good stuff.</small></form></div></section>
+  </main>
+
+  <footer class="footer"><a href="#top" class="brand footer-brand"><span class="brand-symbol">s<span>.</span></span><span class="brand-word">stylecorner<small>WEAR YOUR OWN STORY</small></span></a><p>Good style is personal. <span>✳</span></p><small>© 2026 StyleCorner · Demo storefront · Built with HTML, CSS & Vanilla JavaScript</small></footer>
+
+  <!-- Product details -->
+  <div class="scrim hidden" id="scrim"></div>
+  <section class="product-dialog hidden" id="productDialog" role="dialog" aria-modal="true" aria-labelledby="dialogProductName">
+    <button class="dialog-close" id="closeProductDialog" aria-label="Close">×</button>
+    <div class="dialog-image"><img id="dialogImage" src="" alt="" /><span class="dialog-image-note">STYLECORNER / THE EDIT</span></div>
+    <div class="dialog-details"><div class="eyebrow"><span></span><span id="dialogCategory">THE EVERYDAY EDIT</span></div><h2 id="dialogProductName">Product name</h2><div class="dialog-rating" id="dialogRating">★ 4.5 <span>· Community favourite</span></div><div class="dialog-price" id="dialogPrice"></div><p id="dialogDescription" class="dialog-description"></p><div class="dialog-stock" id="dialogStock">Available in this demo collection</div><div class="detail-extra-actions"><button id="watchThisPriceButton" class="dialog-save">◉ Watch this price</button><button id="giftThisProductButton" class="dialog-save">✦ Find similar gifts</button></div><div class="size-heading"><strong>Pick your size</strong><span id="sizeMessage">Choose to add to bag</span></div><div class="size-list" id="sizeList"></div><button class="button button-dark dialog-add" id="dialogAddButton">Add to bag <span>↗</span></button><button class="dialog-save" id="dialogSaveButton">♡ Save to wishlist</button><div class="dialog-benefits"><span>✓ Easy everyday styling</span><span>✓ Carefully selected</span></div><div class="complete-look-block"><div class="eyebrow"><span></span> MAKE IT A LOOK</div><h3>Complete the look</h3><div id="completeLookItems" class="complete-look-items"></div></div><div id="dialogReviews" class="dialog-reviews"></div></div>
+  </section>
+
+  <!-- Bag / wishlist drawer -->
+  <aside class="drawer hidden" id="drawer" aria-label="Your shopping bag"><div class="drawer-head"><div><div class="eyebrow"><span></span> YOUR LITTLE FINDS</div><h2 id="drawerTitle">Your bag</h2></div><button class="dialog-close" id="closeDrawer" aria-label="Close">×</button></div><div class="drawer-list" id="drawerList"></div><div class="drawer-footer" id="drawerFooter"></div></aside>
+
+  <!-- Style AI overlay -->
+  <section class="ai-dialog hidden" id="aiDialog" role="dialog" aria-modal="true" aria-labelledby="aiTitle">
+    <div class="ai-header"><div class="ai-brand-icon">✦</div><div><div class="eyebrow">YOUR PERSONAL STYLE SIDEKICK</div><h2 id="aiTitle">Style AI <span>studio</span></h2><small><i class="online-dot"></i> Ready to find your look</small></div><button class="dialog-close" id="closeAiDialog" aria-label="Close Style AI">×</button></div>
+    <div class="ai-intro"><span class="ai-sparkle">✳</span><div><strong>Hey, let's make getting dressed more fun.</strong><p>Tell me what's on your calendar, the vibe you're going for or your budget. I'll put together a look from the StyleCorner collection.</p></div></div>
+    <div class="ai-prompts"><button data-prompt="I need a relaxed outfit for college under ₹1500">College day</button><button data-prompt="Help me find a polished office look">Office ready</button><button data-prompt="I need a fun party outfit">Party plans</button><button data-prompt="Build me a comfy travel outfit">Travel mode</button></div><div class="ai-quick-builder"><label>Occasion<select id="aiOccasionQuick"><option value="college">College</option><option value="office">Office</option><option value="party">Party</option><option value="travel">Travel</option><option value="wedding festive">Celebration</option><option value="everyday">Everyday</option></select></label><label>Vibe<select id="aiVibeQuick"><option value="casual">Casual</option><option value="minimal neutral">Minimal</option><option value="streetwear">Streetwear</option><option value="classic">Classic</option><option value="bold colourful">Bold</option></select></label><label>Budget<select id="aiBudgetQuick"><option value="1000">₹1,000</option><option value="1500" selected>₹1,500</option><option value="2500">₹2,500</option><option value="4000">₹4,000</option></select></label><button type="button" id="aiGenerateQuick">Build my look ↗</button></div>
+    <div class="ai-chat" id="aiChat"><div class="chat-bubble assistant-bubble">What's the plan? Tell me the occasion, a style you like, a colour, or even a budget. ✨</div></div>
+    <form class="ai-input-row" id="aiForm"><input id="aiPromptInput" type="text" placeholder="e.g. Something comfy for a college fest..." autocomplete="off" /><button type="submit" aria-label="Send message">↑</button></form>
+    <div class="ai-footnote">Style AI uses a local recommendation engine for this demo. Your message stays in this browser.</div>
+  </section>
+
+  <!-- Compare dock / modal -->
+  <div class="compare-dock hidden" id="compareDock"><span><strong id="compareCount">0</strong> selected to compare</span><button id="viewCompareButton">Compare pieces ↗</button><button id="clearCompareButton" aria-label="Clear compare">×</button></div>
+  <section class="compare-dialog hidden" id="compareDialog" role="dialog" aria-modal="true" aria-labelledby="compareTitle"><div class="compare-head"><div><div class="eyebrow"><span></span> SIDE-BY-SIDE</div><h2 id="compareTitle">Compare your picks.</h2></div><button class="dialog-close" id="closeCompareDialog">×</button></div><div class="compare-table-wrap" id="compareTableWrap"></div></section>
+
+
+  <button class="shopping-assistant-launch" id="shoppingAssistantButton" aria-label="Open shopping assistant">✦<span>Need a hand?</span></button>
+  <aside class="shopping-assistant-panel hidden" id="shoppingAssistantPanel" aria-label="Shopping assistant"><div class="assistant-panel-head"><div><span>✦</span><div><strong>Shop Assistant</strong><small>Here to help you find it</small></div></div><button id="closeShoppingAssistant" aria-label="Close assistant">×</button></div><div class="assistant-panel-chat" id="shoppingAssistantChat"><div class="assistant-note">Hi! Ask me to find a product, show affordable options, compare styles or browse a category.</div></div><form id="shoppingAssistantForm"><input id="shoppingAssistantInput" placeholder="Try ‘show sneakers under ₹2000’" autocomplete="off" /><button>↑</button></form><small class="assistant-disclaimer">Local demo assistant · no external AI service</small></aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
